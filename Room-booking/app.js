@@ -4,6 +4,7 @@ const mongoose = require("mongoose");
 const app = express();
 app.use(express.json());
 
+
 /* ===================== MongoDB Connection ===================== */
 // MongoDB MUST run as replica set
 mongoose.connect("mongodb://localhost:27017/room_booking");
