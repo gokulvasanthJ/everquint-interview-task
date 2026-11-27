@@ -1,4 +1,4 @@
-# Meeting Room Booking Service
+# Room Booking
 
 This project is a simple backend service for booking meeting rooms.  
 It is written using Node.js, Express and MongoDB.
